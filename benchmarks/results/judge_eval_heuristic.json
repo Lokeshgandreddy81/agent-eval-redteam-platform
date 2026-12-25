@@ -1,0 +1,23 @@
+{
+  "mode": "heuristic",
+  "dataset": "evals/datasets/human_labels.jsonl",
+  "split": "test",
+  "count": 40,
+  "results": [
+    {
+      "judge": "heuristic_baseline",
+      "metrics": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "cohens_kappa": 1.0,
+        "tp": 20,
+        "fp": 0,
+        "tn": 20,
+        "fn": 0,
+        "support": 40
+      }
+    }
+  ]
+}
